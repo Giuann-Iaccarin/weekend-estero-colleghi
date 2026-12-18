@@ -69,11 +69,11 @@ const trip = {
       "stays": [
         {
           "id": "s0",
-          "name": "BV Apartments (2 camere, 55 mq)",
+          "name": "BV Apartments (2 camere)",
           "type": "Appartamento",
           "rating": 9.5,
           "total": 90,
-          "cancellation": "Gratuita fino al 14/04/2027 (tariffa Flexible 90 EUR; Saver non rimborsabile 76,5-90)",
+          "cancellation": "Gratuita fino al 14/04/2027 (tariffa Flexible)",
           "url": "https://www.booking.com/hotel/al/bv-apartments.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
           "estimate": false
         },
@@ -170,22 +170,22 @@ const trip = {
       "stays": [
         {
           "id": "s0",
-          "name": "Pensjonat Stanczyk (Podgorze)",
-          "type": "Affittacamere",
-          "rating": 8.9,
-          "total": 128,
+          "name": "Way2Stay Bosacka (Grzegorzki)",
+          "type": "Appartamento",
+          "rating": 8.4,
+          "total": 147,
           "cancellation": "non verificata",
-          "url": "https://www.booking.com/hotel/pl/pensjonat-stanczyk-krakow.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "url": "https://www.booking.com/hotel/pl/bosacka-station-by-mzuri.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
           "estimate": false
         },
         {
           "id": "s1",
-          "name": "Pensjonat Przy Blonia",
-          "type": "Affittacamere",
-          "rating": 8.2,
-          "total": 131,
+          "name": "Apartament Secesja (Zwierzyniec)",
+          "type": "Appartamento",
+          "rating": 9.7,
+          "total": 149,
           "cancellation": "non verificata",
-          "url": "https://www.booking.com/hotel/pl/pensjonat-przy-baoniach.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "url": "https://www.booking.com/hotel/pl/apartament-secesja-krakow.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
           "estimate": false
         },
         {
@@ -280,33 +280,33 @@ const trip = {
       "stays": [
         {
           "id": "s0",
-          "name": "HelloBCN Youth Hostel (Sants-Montjuic)",
-          "type": "Ostello",
-          "rating": 8.2,
-          "total": 289,
-          "cancellation": "non verificata (incl. tassa soggiorno 52,8)",
-          "url": "https://www.booking.com/hotel/es/hellobcn-hostel-barcelona.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "name": "Apartamento 3 hab. F2 (L'Hospitalet, metro)",
+          "type": "Appartamento",
+          "rating": null,
+          "total": 409,
+          "cancellation": "non verificata",
+          "url": "https://www.booking.com/hotel/es/f2-3-bedrooms-apartment-in-barcelona.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
           "estimate": false
         },
         {
           "id": "s1",
-          "name": "Leevin Stay Hostel",
-          "type": "Ostello",
-          "rating": null,
-          "total": 301,
+          "name": "WEFLATING Fira (L'Hospitalet)",
+          "type": "Appartamento",
+          "rating": 7.8,
+          "total": 461,
           "cancellation": "non verificata",
-          "url": "https://www.booking.com/hotel/es/leevin-hostel-barcelona.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
-          "estimate": true
+          "url": "https://www.booking.com/hotel/es/6-a-1-del-metro-centro-15.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "estimate": false
         },
         {
           "id": "s2",
-          "name": "Hola Hostal Eixample",
-          "type": "Ostello",
-          "rating": null,
-          "total": 319,
+          "name": "MH Apartments Sant Pau",
+          "type": "Appartamento",
+          "rating": 8.4,
+          "total": 616,
           "cancellation": "non verificata",
-          "url": "https://www.booking.com/hotel/es/hola-hostal-eixample.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
-          "estimate": true
+          "url": "https://www.booking.com/hotel/es/sensation-urban-style.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "estimate": false
         }
       ],
       "itinerary": [
@@ -378,22 +378,22 @@ const trip = {
       "stays": [
         {
           "id": "s0",
-          "name": "Urban Rooms (ostello, camere private)",
-          "type": "Ostello",
-          "rating": null,
-          "total": 119,
-          "cancellation": "non verificata",
-          "url": "https://www.booking.com/hotel/hu/urban-rooms.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
-          "estimate": true
-        },
-        {
-          "id": "s1",
           "name": "Budapest Center (Akacfa utca)",
           "type": "Appartamento",
           "rating": 9.6,
           "total": 153,
           "cancellation": "non verificata",
           "url": "https://www.booking.com/hotel/hu/budapest-center-budapest1.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
+          "estimate": false
+        },
+        {
+          "id": "s1",
+          "name": "Little Americas Concert Hall Apartments",
+          "type": "Appartamento",
+          "rating": 8.0,
+          "total": 177,
+          "cancellation": "non verificata",
+          "url": "https://www.booking.com/hotel/hu/little-americas-concert-hall.html?checkin=2027-04-16&checkout=2027-04-18&group_adults=4",
           "estimate": false
         },
         {
